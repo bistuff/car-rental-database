@@ -1,6 +1,7 @@
-create table car{
-     char color,
-     vehicle_id
+create table vehicles{
+     color VARCHAR(30),
+price decimal check(price>0),
+     vehicle_id INT PRIMARY KEY
 }
 
 
