@@ -1,0 +1,63 @@
+[
+  {
+    "vehicle_id": 1,
+    "brand": "Toyota",
+    "model": "Yaris Hybrid",
+    "category": "Hatchback",
+    "technical_specs": {
+      "engine_cc": 1490,
+      "horsepower": 116,
+      "transmission": "Automatic",
+      "fuel_type": "Hybrid"
+    },
+    "equipment": [
+      "Rear View Camera",
+      "Adaptive Cruise Control",
+      "Apple CarPlay",
+      "Lane Assist"
+    ],
+    "reviews": [
+      {
+        "user_id": 10,
+        "username": "maria_k",
+        "rating": 5,
+        "comment": "Πολύ οικονομικό και εύκολο στην οδήγηση.",
+        "date": "2026-11-12"
+      },
+      {
+        "user_id": 14,
+        "username": "nikos_p",
+        "rating": 4,
+        "comment": "Εξαιρετικό για test drive μέσα στην πόλη.",
+        "date": "2026-11-18"
+      }
+    ]
+  },
+  {
+    "vehicle_id": 2,
+    "brand": "Peugeot",
+    "model": "2008 GT",
+    "category": "SUV",
+    "technical_specs": {
+      "engine_cc": 1199,
+      "horsepower": 130,
+      "transmission": "Automatic",
+      "fuel_type": "Petrol"
+    },
+    "equipment": [
+      "3D i-Cockpit",
+      "LED Headlights",
+      "Parking Sensors",
+      "Sport Mode"
+    ],
+    "reviews": [
+      {
+        "user_id": 22,
+        "username": "giorgos_d",
+        "rating": 5,
+        "comment": "Πολύ άνετο ταξίδι και ωραίο κράτημα.",
+        "date": "2026-12-01"
+      }
+    ]
+  }
+]
