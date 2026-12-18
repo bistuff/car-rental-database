@@ -1,8 +1,11 @@
-create table vehicles{
-     color VARCHAR(30),
-price decimal check(price>0),
-     vehicle_id INT PRIMARY KEY
-}
+create table vehicles(
+price decimal(10,2) check(price>0),
+     vehicle_id INT PRIMARY KEY,
+     availability_status varchar(20)
+)
+
+
+
 
 
 
