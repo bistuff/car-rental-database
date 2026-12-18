@@ -1,0 +1,23 @@
+[
+  {
+    "user_id": 10,
+    "timestamp": "2026-12-10T14:20:00Z",
+    "filters_applied": {
+      "category": "SUV",
+      "max_price": 60,
+      "transmission": "Automatic"
+    },
+    "results_count": 4,
+    "clicked_vehicle_ids": [1, 2]
+  },
+  {
+    "user_id": 14,
+    "timestamp": "2026-12-11T18:05:00Z",
+    "filters_applied": {
+      "fuel_type": "Hybrid",
+      "transmission": "Automatic"
+    },
+    "results_count": 2,
+    "clicked_vehicle_ids": [1]
+  }
+]
